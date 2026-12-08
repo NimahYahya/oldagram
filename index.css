@@ -57,9 +57,7 @@ header {
     margin-top: 0;
 }
 
-.post {
-    width: 375px;
-}
+
 .icon{
     width: 24px;
     height: 24px;
@@ -84,3 +82,15 @@ header {
     
 }
 
+.post {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+@media (max-width: 600px) {
+    .container {
+        width: 100%;
+        max-width: none;
+    }
+}
